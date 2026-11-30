@@ -1,0 +1,71 @@
+### Cadastrar Usuário 1
+POST http://localhost:3000/usuario
+Content-Type: application/json
+
+{
+    "nome": "Ana",
+    "email": "ana@gmail.com",
+    "cpf": "123.456.789-12",
+    "telefone": "48-98877-6655"
+}
+
+### Cadastrar Usuário 2
+POST http://localhost:3000/usuario
+Content-Type: application/json
+
+{
+    "nome": "Bruno",
+    "email": "bruno@gmail.com",
+    "cpf": "456.123.789-23",
+    "telefone": " 47-95544-3322"
+}
+
+### Cadastrar Usuário 3
+POST http://localhost:3000/usuario
+Content-Type: application/json
+
+{
+    "nome": "Diego",
+    "email": "diego@gmail.com",
+    "cpf": "789.456.123-34",
+    "telefone": "47-94488-7755"
+}
+
+### Consultar Usuario
+GET http://localhost:3000/usuario/3
+
+
+### Cadastrar Perfume 1
+POST http://localhost:3000/perfume
+Content-Type: application/json
+
+{
+    "fragrancia": "AMADEIRADO",
+    "volume": "100",
+    "quantidade": "35",
+    "preco": "189.90",
+    "idUsuario": "2"
+}
+
+### Cadastrar Perfume 2
+POST http://localhost:3000/perfume
+Content-Type: application/json
+
+{
+    "fragrancia": "FLORAL",
+    "volume": "75",
+    "quantidade": "50",
+    "preco": "145.00",
+    "idUsuario": "1"
+}
+### Cadastrar Perfume 3
+POST http://localhost:3000/perfume
+Content-Type: application/json
+
+{
+    "fragrancia": "CITRICO",
+    "volume": "150",
+    "quantidade": "20",
+    "preco": "110.50",
+    "idUsuario": "3"
+}
